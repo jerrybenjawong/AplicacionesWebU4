@@ -1,0 +1,43 @@
+# Dependencias
+node_modules/
+venv/
+
+# Compilación y caché PWA
+dist/
+dist-ssr/
+dev-dist/
+.vite/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+*.local
+*.tmp
+*.temp
+.DS_Store
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Editores y sistema operativo
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Respaldo de base de datos y resultados locales
+backups/
+*.dump
+*.backup
+*.archive
+*.archive.gz
+*.bson.gz
+perf-results*.json
